@@ -1,0 +1,274 @@
+.store-shell {
+  min-height: 100vh;
+  background: #0f0d10;
+  color: #fff;
+}
+
+.store-header {
+  border-bottom: 1px solid #262328;
+  background: #121012;
+}
+
+.promo-strip {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  min-height: 52px;
+  padding: 0 2rem;
+  background: #312630;
+}
+
+.promo-strip__message {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+  font-weight: 700;
+}
+
+.promo-logo {
+  width: 38px;
+  height: 38px;
+  display: grid;
+  place-items: center;
+  border-radius: 8px;
+  background: linear-gradient(135deg, #c52ba7, #7f1bd0);
+  font-size: 1.8rem;
+}
+
+.promo-code {
+  padding: 0.45rem 0.75rem;
+  border: 1px dashed #e38ddb;
+}
+
+.promo-download {
+  border: none;
+  border-radius: 6px;
+  padding: 0.8rem 1.1rem;
+  background: #b11fd2;
+  color: #fff;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.utility-bar,
+.main-nav,
+.store-content,
+.store-footer {
+  width: min(1720px, calc(100% - 4rem));
+  margin: 0 auto;
+}
+
+.utility-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  min-height: 44px;
+  color: #d4cbd7;
+}
+
+.utility-links {
+  display: flex;
+  gap: 0.4rem;
+  margin-left: auto;
+}
+
+.utility-link {
+  display: inline-flex;
+  gap: 0.45rem;
+  align-items: center;
+  border: none;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+
+.main-nav {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: 1.5rem;
+  min-height: 70px;
+  border-top: 1px solid #242024;
+}
+
+.brand-lockup {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+  text-decoration: none;
+}
+
+.brand-lockup__name {
+  color: #ef5ad2;
+  font-size: 3rem;
+  font-weight: 900;
+  line-height: 1;
+  letter-spacing: -0.05em;
+}
+
+.brand-lockup__elite {
+  padding: 0.35rem 0.6rem;
+  border-radius: 10px;
+  background: #f3d391;
+  color: #2c2413;
+  font-size: 0.78rem;
+  font-weight: 800;
+}
+
+.main-nav__links {
+  display: flex;
+  gap: 2rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.main-nav__link {
+  color: #ece8ed;
+  text-decoration: none;
+  font-size: 0.95rem;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.main-nav__actions {
+  display: flex;
+  gap: 0.55rem;
+}
+
+.nav-icon {
+  position: relative;
+  width: 42px;
+  height: 42px;
+  border: none;
+  border-radius: 999px;
+  background: transparent;
+  color: #fff;
+  font-size: 1.15rem;
+  cursor: pointer;
+}
+
+.nav-icon.is-active,
+.nav-icon:hover {
+  background: #1e1920;
+}
+
+.nav-icon__badge {
+  position: absolute;
+  top: -3px;
+  right: -2px;
+  min-width: 18px;
+  height: 18px;
+  display: grid;
+  place-items: center;
+  border-radius: 999px;
+  background: #d049b6;
+  color: #fff;
+  font-size: 0.65rem;
+  font-weight: 800;
+}
+
+.store-content {
+  padding-bottom: 2rem;
+}
+
+.store-shell.is-compact .store-content {
+  padding-top: 2rem;
+}
+
+.store-footer {
+  padding: 2.5rem 0 3rem;
+  border-top: 1px solid #262328;
+}
+
+.store-footer__grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1.5rem;
+}
+
+.store-footer__grid h3 {
+  margin: 0 0 0.9rem;
+  color: #fff;
+}
+
+.store-footer__grid ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.store-footer__grid li + li {
+  margin-top: 0.55rem;
+}
+
+.store-footer__grid a {
+  color: #aaa1ad;
+  text-decoration: none;
+}
+
+.store-footer__bottom {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-top: 1.5rem;
+  margin-top: 1.5rem;
+  border-top: 1px solid #262328;
+  color: #958d98;
+}
+
+@media (max-width: 1080px) {
+  .promo-strip,
+  .utility-bar,
+  .main-nav,
+  .store-content,
+  .store-footer {
+    width: min(100%, calc(100% - 2rem));
+  }
+
+  .main-nav {
+    grid-template-columns: 1fr;
+    padding: 0.85rem 0 1rem;
+  }
+
+  .main-nav__links {
+    justify-content: start;
+    gap: 1rem;
+    overflow-x: auto;
+    flex-wrap: nowrap;
+  }
+
+  .main-nav__actions {
+    justify-content: end;
+  }
+
+  .store-footer__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 720px) {
+  .promo-strip {
+    padding: 0.8rem 1rem;
+  }
+
+  .promo-strip,
+  .promo-strip__message,
+  .store-footer__bottom {
+    flex-direction: column;
+    align-items: start;
+  }
+
+  .utility-bar {
+    display: none;
+  }
+
+  .brand-lockup__name {
+    font-size: 2.4rem;
+  }
+
+  .store-footer__grid {
+    grid-template-columns: 1fr;
+  }
+}
